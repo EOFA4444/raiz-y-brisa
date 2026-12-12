@@ -61,17 +61,15 @@ Lista que hice comparando el sitio con `contexto.md` antes de cambiar nada.
 
 ## Parte 2. Mis skills
 
-<!-- Escríbela tú con lo que de verdad hiciste en tu agente. Abajo hay un borrador con lo que pasó. -->
-
 ### Skill 1: frontend-design (diseño)
-- **Qué le pedí:** rediseñar el sitio usando solo los colores de marca de `contexto.md` (salvia, crema, terracota y texto #2b2b2b), máximo dos tipografías (serif para títulos y sans-serif para texto), mucho espacio en blanco y fotos con la misma proporción, y que funcionara en el celular.
-- **Qué arregló:** quitó los anchos fijos de 1100 px y puso un diseño fluido, agregó el `viewport`, usó Fraunces y Figtree, dejó un solo botón principal ("Pedir por WhatsApp") en terracota y de 48 px de alto, mostró las fotos cuadradas sin deformarlas y subió el contraste del texto.
-- **Un problema que no vio:** en la primera versión, el texto blanco de la portada quedaba sobre la foto verde clara y casi no se leía. Lo encontré al tomar capturas a 390 px de ancho (tamaño de celular) y lo corregí oscureciendo la portada (commit "Contraste"). También había escrito "que hacemos nosotras", algo que `contexto.md` no dice, y lo cambié por "que hacemos a mano".
+- Qué le pedí: rediseñar el sitio solo con los colores de marca de contexto.md (salvia, crema, terracota y texto #2b2b2b), máximo dos tipografías (serif para títulos, sans-serif para texto), mucho espacio en blanco, fotos con la misma proporción y que funcionara en celular.
+- Qué arregló: quitó los anchos fijos de 1100 px, agregó el viewport, puso Fraunces y Figtree, dejó un solo botón principal ("Pedir por WhatsApp"), mostró las fotos cuadradas sin aplastarlas y subió el contraste de los textos grises.
+- Un problema que no vio: dejó el botón en terracota con texto blanco, que solo llega a 4.3:1 de contraste (el mínimo es 4.5:1), y lo mismo con el salvia (4.48:1). No lo detectó; lo encontró después impeccable y lo corregí. También escribió "que hacemos nosotras", algo que contexto.md no dice, y lo cambié por "que hacemos a mano".
 
-### Skill 2: [NOMBRE DE TU SKILL DE SEO]
-- **Qué le pedí:** [ESCRIBE AQUÍ]
-- **Qué arregló:** robots.txt, `noindex`, canonical, sitemap, idioma es-MX, títulos y descripciones, Open Graph y datos estructurados con los tres productos a su precio real.
-- **Un problema que no vio:** [ESCRIBE AQUÍ, o cómo comprobaste que no se le escapó nada]
+### Skill 2: impeccable (calidad y revisión)
+- Qué le pedí: revisar el sitio ya arreglado contra contexto.md y decirme qué problema quedaba, sin cambiar nada. Después, que arreglara lo que encontró con un commit por arreglo.
+- Qué arregló: agregó el favicon (no había ninguno, y Google mostraba un ícono genérico y el navegador daba error 404), el og:description en productos.html, una imagen para compartir de 1200×630, enlaces al inicio con ./ para que coincidan con el canonical y quitó la carga diferida de las fotos visibles al abrir productos.html.
+- Un problema que no vio: puso "en existencia" (availability) en los datos para Google, pero contexto.md no dice si hay inventario, y la regla es no publicar datos que no estén ahí. Lo detecté al revisar su lista y le pedí quitarlo. El problema de contraste sí lo vio, pero no lo arregló porque no estaba en lo que le pedí.
 
 ## Parte 3. La decisión
 

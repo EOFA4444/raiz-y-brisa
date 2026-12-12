@@ -73,8 +73,6 @@ Lista que hice comparando el sitio con `contexto.md` antes de cambiar nada.
 
 ## Parte 3. La decisión
 
-<!-- Escríbela tú; aquí están las cuentas hechas con contexto.md. -->
-
 Fórmula: margen = (precio − costo − comisión − envío) ÷ precio. La comisión es 3.5% del cobro + $3. El envío le cuesta $95 al negocio.
 
 | Producto | Precio | Costo | Comisión | Envío gratis: utilidad | Envío gratis: margen | Si la clienta paga el envío: margen |

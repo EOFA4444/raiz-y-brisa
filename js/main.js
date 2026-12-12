@@ -1,6 +1,4 @@
-alert("Bienvenido a nuestra tienda!!!");
-console.log("hola, esto funciona");
-
-function cambiarColor() {
-  document.body.style.background = "red";
-}
+// Año actual en el pie de página
+document.querySelectorAll('[data-anio]').forEach(function (el) {
+  el.textContent = new Date().getFullYear();
+});

@@ -4,6 +4,9 @@
   --salvia-oscura: #4a6857;
   --crema: #f6f1e7;
   --terracota: #b5654a;
+  /* Variantes un poco más oscuras solo para fondos con texto blanco (contraste 4.5:1 o más) */
+  --salvia-fondo: #567965;      /* 4.86:1 con blanco; --salvia da 4.48:1 */
+  --terracota-boton: #ad6045;   /* 4.63:1 con blanco; --terracota da 4.26:1 */
   --texto: #2b2b2b;
   --blanco: #ffffff;
   --serif: "Fraunces", Georgia, serif;
@@ -85,7 +88,7 @@ a:focus-visible, .btn:focus-visible {
 .hero {
   background:
     linear-gradient(rgba(74, 104, 87, 0.82), rgba(74, 104, 87, 0.82)),
-    var(--salvia) url("../img/hero.jpg") center / cover no-repeat;
+    var(--salvia-fondo) url("../img/hero.jpg") center / cover no-repeat;
   color: var(--blanco);
 }
 .hero-texto {
@@ -99,7 +102,7 @@ a:focus-visible, .btn:focus-visible {
 /* Botón principal (solo uno por página) */
 .btn {
   display: inline-block;
-  background: var(--terracota);
+  background: var(--terracota-boton);
   color: var(--blanco);
   font-weight: 600;
   font-size: 1.05rem;

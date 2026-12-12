@@ -67,7 +67,7 @@ Lista que hice comparando el sitio con `contexto.md` antes de cambiar nada.
 - Un problema que no vio: dejó el botón en terracota con texto blanco, que solo llega a 4.3:1 de contraste (el mínimo es 4.5:1), y lo mismo con el salvia (4.48:1). No lo detectó; lo encontró después impeccable y lo corregí. También escribió "que hacemos nosotras", algo que contexto.md no dice, y lo cambié por "que hacemos a mano".
 
 ### Skill 2: impeccable (calidad y revisión)
-- Qué le pedí: revisar el sitio ya arreglado contra contexto.md y decirme qué problema quedaba, sin cambiar nada. Después, que arreglara lo que encontró con un commit por arreglo.
+- Qué le pedí: la revisión del sitio ya arreglado contra contexto.md fue manual, porque no había una skill de SEO instalada. Usé impeccable para hacer los arreglos que salieron de esa revisión, con un commit por arreglo, y su revisor de diseño fue el que marcó el problema de contraste.
 - Qué arregló: agregó el favicon (no había ninguno, y Google mostraba un ícono genérico y el navegador daba error 404), el og:description en productos.html, una imagen para compartir de 1200×630, enlaces al inicio con ./ para que coincidan con el canonical y quitó la carga diferida de las fotos visibles al abrir productos.html.
 - Un problema que no vio: puso "en existencia" (availability) en los datos para Google, pero contexto.md no dice si hay inventario, y la regla es no publicar datos que no estén ahí. Lo detecté al revisar su lista y le pedí quitarlo. El problema de contraste sí lo vio, pero no lo arregló porque no estaba en lo que le pedí.
 

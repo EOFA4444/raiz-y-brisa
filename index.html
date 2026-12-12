@@ -28,49 +28,78 @@
 </head>
 <body>
 
-<div class="header">
-  <div class="logo">RAÍZ Y BRISA</div>
-  <div class="menu">
-    <a href="#catalogo">Catálogo</a>
+<header class="encabezado">
+  <a class="logo" href="./">Raíz y Brisa</a>
+  <nav class="menu" aria-label="Principal">
     <a href="productos.html">Productos</a>
+    <a href="#envios">Envíos</a>
     <a href="#contacto">Contacto</a>
-    <span class="tel">Tel: 442 555 0142</span>
-  </div>
-</div>
+  </nav>
+</header>
 
 <div class="banner">ENVÍO GRATIS EN TODOS LOS PEDIDOS</div>
 
-<div class="hero">
-  <img src="img/hero-original.jpg">
-  <h1>Bienvenidos a nuestra página web</h1>
-  <p>Somos una empresa dedicada a la venta de productos</p>
-  <a href="#" class="btn">Clic aquí</a>
-</div>
-
-<div class="seccion">
-  <h1>Nuestra historia</h1>
-  <p>Desde 2024 hacemos cosmética natural a mano en Querétaro. Enviamos a todo el país y tu pedido llega en 3 a 5 días hábiles.</p>
-  <h4>Lo que nos hace diferentes</h4>
-  <p>Cosmética natural hecha a mano en Querétaro.</p>
-</div>
-
-<div class="seccion" id="catalogo-productos">
-  <h1>Lo que vendemos</h1>
-  <div class="fila">
-    <div class="tarjeta"><img src="img/jabon.jpg" alt="imagen"><h3>Jabón de avena</h3><p>$180</p></div>
-    <div class="tarjeta"><img src="img/crema.jpg" alt="foto1"><h3>Crema de caléndula</h3><p>$320</p></div>
-    <div class="tarjeta"><img src="img/set.jpg"><h3>Set de regalo</h3><p>$540</p></div>
+<main>
+<section class="hero">
+  <div class="hero-texto">
+    <h1>Cosmética natural hecha a mano en Querétaro</h1>
+    <p>Jabones, cremas y sets de regalo que hacemos nosotras. Pide por WhatsApp y te llega a cualquier parte de México en 3 a 5 días hábiles.</p>
+    <a class="btn" href="https://wa.me/524425550142?text=Hola%2C%20quiero%20hacer%20un%20pedido%20en%20Ra%C3%ADz%20y%20Brisa">Pedir por WhatsApp</a>
   </div>
-</div>
+</section>
 
+<section class="seccion" id="productos">
+  <h2>Nuestros productos</h2>
+  <div class="fila">
+    <article class="tarjeta">
+      <img src="img/jabon.jpg" alt="Jabón de avena de Raíz y Brisa" width="600" height="600" loading="lazy">
+      <h3>Jabón de avena</h3>
+      <p class="precio">$180 MXN</p>
+      <p class="ingredientes">Ingredientes: [PENDIENTE]</p>
+      <a class="enlace" href="https://wa.me/524425550142?text=Hola%2C%20quiero%20pedir%3A%20Jab%C3%B3n%20de%20avena">Pedir jabón de avena por WhatsApp</a>
+    </article>
+    <article class="tarjeta">
+      <img src="img/crema.jpg" alt="Crema de caléndula de Raíz y Brisa" width="600" height="600" loading="lazy">
+      <h3>Crema de caléndula</h3>
+      <p class="precio">$320 MXN</p>
+      <p class="ingredientes">Ingredientes: [PENDIENTE]</p>
+      <a class="enlace" href="https://wa.me/524425550142?text=Hola%2C%20quiero%20pedir%3A%20Crema%20de%20cal%C3%A9ndula">Pedir crema de caléndula por WhatsApp</a>
+    </article>
+    <article class="tarjeta">
+      <img src="img/set.jpg" alt="Set de regalo de Raíz y Brisa" width="600" height="600" loading="lazy">
+      <h3>Set de regalo</h3>
+      <p class="precio">$540 MXN</p>
+      <p class="ingredientes">Ingredientes: [PENDIENTE]</p>
+      <a class="enlace" href="https://wa.me/524425550142?text=Hola%2C%20quiero%20pedir%3A%20Set%20de%20regalo">Pedir set de regalo por WhatsApp</a>
+    </article>
+  </div>
+  <p><a class="enlace" href="productos.html">Ver todos los productos y precios</a></p>
+</section>
 
-<div class="seccion" id="contacto">
-  <h2>Contáctanos</h2>
-  <p>Escríbenos al correo o por teléfono: 442 555 0142</p>
-  <a href="#" class="btn">Haz clic aquí</a>
-</div>
+<section class="seccion" id="nosotros">
+  <h2>Quiénes somos</h2>
+  <p>Raíz y Brisa nació en 2024 en Querétaro. Hacemos a mano jabones, cremas y sets de regalo de cosmética natural, y los enviamos a todo el país.</p>
+</section>
 
-<div class="footer">© <span data-anio>2026</span> Raíz y Brisa. Todos los derechos reservados.</div>
+<section class="seccion" id="envios">
+  <h2>Envíos</h2>
+  <p>Enviamos a todo México. Tu pedido llega en 3 a 5 días hábiles.</p>
+</section>
+
+<section class="seccion" id="contacto">
+  <h2>Contacto</h2>
+  <ul class="datos">
+    <li>WhatsApp y teléfono: <a href="https://wa.me/524425550142">442 555 0142</a></li>
+    <li>Correo: <a href="mailto:hola@raizybrisa.example">hola@raizybrisa.example</a></li>
+    <li>Horario: lunes a viernes de 10:00 a 18:00</li>
+  </ul>
+</section>
+</main>
+
+<footer class="pie">
+  <p>© <span data-anio>2026</span> Raíz y Brisa · Querétaro, México</p>
+  <p><a href="tel:+524425550142">442 555 0142</a> · <a href="mailto:hola@raizybrisa.example">hola@raizybrisa.example</a></p>
+</footer>
 
 <script src="js/main.js"></script>
 </body>

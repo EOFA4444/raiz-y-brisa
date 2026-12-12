@@ -24,31 +24,53 @@
 </head>
 <body>
 
-<div class="header">
-  <div class="logo">RAÍZ Y BRISA</div>
-  <div class="menu">
-    <a href="index.html">Inicio</a>
+<header class="encabezado">
+  <a class="logo" href="index.html">Raíz y Brisa</a>
+  <nav class="menu" aria-label="Principal">
     <a href="productos.html">Productos</a>
+    <a href="index.html#envios">Envíos</a>
     <a href="index.html#contacto">Contacto</a>
-    <span class="tel">Tel: 442 555 0142</span>
-  </div>
-</div>
+  </nav>
+</header>
 
-<div class="seccion">
-  <h1>Productos</h1>
-  <h2>Cuidado de la piel</h2>
-  <div class="fila">
-    <div class="tarjeta"><img src="img/jabon.jpg" alt="imagen"><h4>Jabón de avena</h4><p>Precio: $180</p></div>
-    <div class="tarjeta"><img src="img/crema.jpg" alt="imagen"><h4>Crema de caléndula</h4><p>Precio: $320</p></div>
-  </div>
-  <h2>Regalos</h2>
-  <div class="fila">
-    <div class="tarjeta"><img src="img/set.jpg" alt="imagen"><h4>Set de regalo</h4><p>Precio: $540</p></div>
-  </div>
-  <a href="#" class="btn">Clic aquí</a>
-</div>
+<div class="banner">ENVÍO GRATIS EN TODOS LOS PEDIDOS</div>
 
-<div class="footer">© <span data-anio>2026</span> Raíz y Brisa. Todos los derechos reservados.</div>
+<main>
+<section class="seccion">
+  <h1>Productos y precios</h1>
+  <p>Todos los precios están en pesos mexicanos e incluyen IVA. Pide por WhatsApp y te confirmamos tu pedido.</p>
+  <div class="fila">
+    <article class="tarjeta">
+      <img src="img/jabon.jpg" alt="Jabón de avena de Raíz y Brisa" width="600" height="600" loading="lazy">
+      <h2>Jabón de avena</h2>
+      <p class="precio">$180 MXN</p>
+      <p class="ingredientes">Ingredientes: [PENDIENTE]</p>
+      <a class="enlace" href="https://wa.me/524425550142?text=Hola%2C%20quiero%20pedir%3A%20Jab%C3%B3n%20de%20avena">Pedir jabón de avena por WhatsApp</a>
+    </article>
+    <article class="tarjeta">
+      <img src="img/crema.jpg" alt="Crema de caléndula de Raíz y Brisa" width="600" height="600" loading="lazy">
+      <h2>Crema de caléndula</h2>
+      <p class="precio">$320 MXN</p>
+      <p class="ingredientes">Ingredientes: [PENDIENTE]</p>
+      <a class="enlace" href="https://wa.me/524425550142?text=Hola%2C%20quiero%20pedir%3A%20Crema%20de%20cal%C3%A9ndula">Pedir crema de caléndula por WhatsApp</a>
+    </article>
+    <article class="tarjeta">
+      <img src="img/set.jpg" alt="Set de regalo de Raíz y Brisa" width="600" height="600" loading="lazy">
+      <h2>Set de regalo</h2>
+      <p class="precio">$540 MXN</p>
+      <p class="ingredientes">Ingredientes: [PENDIENTE]</p>
+      <a class="enlace" href="https://wa.me/524425550142?text=Hola%2C%20quiero%20pedir%3A%20Set%20de%20regalo">Pedir set de regalo por WhatsApp</a>
+    </article>
+  </div>
+  <p><a class="btn" href="https://wa.me/524425550142?text=Hola%2C%20quiero%20hacer%20un%20pedido%20en%20Ra%C3%ADz%20y%20Brisa">Pedir por WhatsApp</a></p>
+</section>
+</main>
+
+<footer class="pie">
+  <p>© <span data-anio>2026</span> Raíz y Brisa · Querétaro, México</p>
+  <p><a href="tel:+524425550142">442 555 0142</a> · <a href="mailto:hola@raizybrisa.example">hola@raizybrisa.example</a></p>
+</footer>
+
 <script src="js/main.js"></script>
 </body>
 </html>

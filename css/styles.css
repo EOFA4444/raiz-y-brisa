@@ -83,7 +83,9 @@ a:focus-visible, .btn:focus-visible {
 
 /* Portada */
 .hero {
-  background: var(--salvia) url("../img/hero.jpg") center / cover no-repeat;
+  background:
+    linear-gradient(rgba(74, 104, 87, 0.82), rgba(74, 104, 87, 0.82)),
+    var(--salvia) url("../img/hero.jpg") center / cover no-repeat;
   color: var(--blanco);
 }
 .hero-texto {

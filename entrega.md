@@ -1,7 +1,7 @@
 # Entrega: Raíz y Brisa
 
-- Sitio en Vercel: [PEGAR ENLACE DE VERCEL]
-- Repositorio: [PEGAR ENLACE DE GITHUB]
+- Sitio en Vercel: https://raiz-y-brisa-five.vercel.app
+- Repositorio: https://github.com/EOFA4444/raiz-y-brisa
 
 ## Parte 1. Lo que estaba mal
 
